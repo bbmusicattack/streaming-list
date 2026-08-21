@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>BiiiG 원클릭 스트리밍</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      background: #000;
+    }
+
+    body {
+      margin: 0;
+      background: #000;
+      color: #fff;
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Apple SD Gothic Neo",
+        "Pretendard",
+        "Noto Sans KR",
+        Arial,
+        sans-serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 48px 20px 60px;
+    }
+
+    .eyebrow {
+      margin-bottom: 8px;
+      color: #ffd900;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.25;
+      letter-spacing: -0.04em;
+    }
+
+    .description {
+      margin: 12px 0 36px;
+      color: #aaa;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .platform {
+      margin-bottom: 16px;
+      padding: 22px 18px;
+      background: #151515;
+      border: 1px solid #292929;
+      border-radius: 20px;
+    }
+
+    .platform-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .platform-name {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .badge {
+      flex-shrink: 0;
+      padding: 6px 9px;
+      background: #2a2a2a;
+      border-radius: 999px;
+      color: #ccc;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .device {
+      margin-top: 18px;
+    }
+
+    .device:first-of-type {
+      margin-top: 0;
+    }
+
+    .device-title {
+      margin-bottom: 9px;
+      color: #ddd;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .guide {
+      margin: -1px 0 12px;
+      padding: 11px 13px;
+      background: #24210c;
+      border-radius: 10px;
+      color: #ffe96b;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .button {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      min-height: 56px;
+      padding: 0 17px;
+      background: #fff;
+      border-radius: 12px;
+      color: #000;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 800;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .button:active {
+      opacity: 0.75;
+      transform: scale(0.99);
+    }
+
+    .arrow {
+      font-size: 19px;
+    }
+
+    .multi-buttons {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .step-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 54px;
+      padding: 0 10px;
+      background: #fff;
+      border-radius: 12px;
+      color: #000;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 800;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .step-button:active {
+      opacity: 0.75;
+      transform: scale(0.99);
+    }
+
+    .divider {
+      height: 1px;
+      margin: 18px 0;
+      background: #292929;
+    }
+
+    footer {
+      margin-top: 32px;
+      color: #666;
+      font-size: 12px;
+      line-height: 1.6;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <div class="eyebrow">BiiiG STREAMING</div>
+
+    <h1>원클릭 스트리밍</h1>
+
+    <p class="description">
+      이용 중인 음원 플랫폼과 기기를 선택해주세요.<br>
+      버튼을 누르면 원클릭 스트리밍 링크로 이동합니다.
+    </p>
+
+
+    <!-- 멜론 -->
+    <section class="platform">
+
+      <div class="platform-header">
+        <h2 class="platform-name">멜론</h2>
+        <span class="badge">Melon</span>
+      </div>
+
+      <div class="device">
+        <div class="device-title">iPhone</div>
+
+        <a
+          class="button"
+          href="https://vip_2.uzu.kr"
+        >
+          <span>18곡 한 번에 추가</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <div class="device">
+        <div class="device-title">iPad</div>
+
+        <a
+          class="button"
+          href="https://vip_1.uzu.kr"
+        >
+          <span>18곡 한 번에 추가</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <div class="device">
+        <div class="device-title">Android</div>
+
+        <div class="guide">
+          전체 곡 추가를 위해 아래 4개 버튼을 순서대로 모두 눌러주세요.
+        </div>
+
+        <div class="multi-buttons">
+
+          <a
+            class="step-button"
+            href="https://vip_3.uzu.kr"
+          >
+            1 / 4
+          </a>
+
+          <a
+            class="step-button"
+            href="https://vip_4.uzu.kr"
+          >
+            2 / 4
+          </a>
+
+          <a
+            class="step-button"
+            href="https://vip_5.uzu.kr"
+          >
+            3 / 4
+          </a>
+
+          <a
+            class="step-button"
+            href="https://vip_6.uzu.kr"
+          >
+            4 / 4
+          </a>
+
+        </div>
+      </div>
+
+    </section>
+
+
+    <!-- 지니 -->
+    <section class="platform">
+
+      <div class="platform-header">
+        <h2 class="platform-name">지니</h2>
+        <span class="badge">genie</span>
+      </div>
+
+      <div class="device">
+        <div class="device-title">Android</div>
+
+        <a
+          class="button"
+          href="https://dlsaijfls.uzu.kr"
+        >
+          <span>원클릭 스트리밍</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <div class="device">
+        <div class="device-title">iPhone</div>
+
+        <a
+          class="button"
+          href="https://dilsjfosid.uzu.kr"
+        >
+          <span>원클릭 스트리밍</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+
+    </section>
+
+
+    <!-- 벅스 -->
+    <section class="platform">
+
+      <div class="platform-header">
+        <h2 class="platform-name">벅스</h2>
+        <span class="badge">Bugs</span>
+      </div>
+
+      <div class="device">
+        <div class="device-title">Android · iPhone</div>
+
+        <a
+          class="button"
+          href="https://vip_15.uzu.kr"
+        >
+          <span>앱에서 원클릭 스트리밍</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+
+      <div class="device">
+        <div class="device-title">Web</div>
+
+        <a
+          class="button"
+          href="https://vip_16.uzu.kr"
+        >
+          <span>웹에서 원클릭 스트리밍</span>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+
+    </section>
+
+
+    <!-- VIBE -->
+    <section class="platform">
+
+      <div class="platform-header">
+        <h2 class="platform-name">VIBE</h2>
+        <span class="badge">전 기종 공통</span>
+      </div>
+
+      <div class="guide">
+        전체 곡 추가를 위해 아래 4개 버튼을 순서대로 모두 눌러주세요.
+      </div>
+
+      <div class="multi-buttons">
+
+        <a
+          class="step-button"
+          href="https://dkljfalsijf.uzu.kr"
+        >
+          1 / 4
+        </a>
+
+        <a
+          class="step-button"
+          href="https://sdlfjsf.uzu.kr"
+        >
+          2 / 4
+        </a>
+
+        <a
+          class="step-button"
+          href="https://dsoajfsd.uzu.kr"
+        >
+          3 / 4
+        </a>
+
+        <a
+          class="step-button"
+          href="https://sdofa.uzu.kr"
+        >
+          4 / 4
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- FLO -->
+    <section class="platform">
+
+      <div class="platform-header">
+        <h2 class="platform-name">FLO</h2>
+        <span class="badge">전 기종 공통</span>
+      </div>
+
+      <a
+        class="button"
+        href="https://doifjsod.uzu.kr"
+      >
+        <span>원클릭 스트리밍</span>
+        <span class="arrow">→</span>
+      </a>
+
+    </section>
+
+
+    <footer>
+      BiiiG · BIGBANG Streaming Support
+    </footer>
+
+  </main>
+
+</body>
+</html>
